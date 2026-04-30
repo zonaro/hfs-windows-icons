@@ -1,0 +1,2 @@
+D:\GIT\hfs-windows-icons\dist\bin\IconExtractor.pdb
+D:\GIT\hfs-windows-icons\dist\bin\IconExtractor.exe

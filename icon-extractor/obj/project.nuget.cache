@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "qAG1+0uJ8QI=",
+  "success": true,
+  "projectFilePath": "D:\\GIT\\hfs-windows-icons\\icon-extractor\\IconExtractor.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\zonar\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.7\\microsoft.net.illink.tasks.10.0.7.nupkg.sha512",
+    "C:\\Users\\zonar\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\10.0.7\\microsoft.netcore.app.runtime.win-x64.10.0.7.nupkg.sha512",
+    "C:\\Users\\zonar\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\10.0.7\\microsoft.windowsdesktop.app.runtime.win-x64.10.0.7.nupkg.sha512",
+    "C:\\Users\\zonar\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\10.0.7\\microsoft.aspnetcore.app.runtime.win-x64.10.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}
