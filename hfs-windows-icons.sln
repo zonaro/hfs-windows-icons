@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "icon-extractor", "icon-extractor", "{92AE089E-5676-6820-BB9B-BD3606C93CA3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IconExtractor", "icon-extractor\IconExtractor.csproj", "{BB93F8B1-6585-90F7-A5CA-183065F6A450}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BB93F8B1-6585-90F7-A5CA-183065F6A450}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB93F8B1-6585-90F7-A5CA-183065F6A450}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB93F8B1-6585-90F7-A5CA-183065F6A450}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB93F8B1-6585-90F7-A5CA-183065F6A450}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BB93F8B1-6585-90F7-A5CA-183065F6A450} = {92AE089E-5676-6820-BB9B-BD3606C93CA3}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BCA595D5-AB32-4379-80E9-DCA3E55CEDF9}
+	EndGlobalSection
+EndGlobal
