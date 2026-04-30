@@ -4,7 +4,7 @@ A plugin for [Rejetto HFS](https://github.com/rejetto/hfs) that extracts the nat
 
 ## Overview
 
-This plugin no longer relies on `.directory` or `desktop.ini` metadata. Instead, it always extracts the Windows icon associated with each file or folder and injects it directly into the HFS entry.
+This plugin extracts the Windows icon associated with each file or folder and injects it directly into the HFS entry.
 
 The plugin is designed for Windows only and uses a small native C# helper to read shell icon resources and return PNG icon data.
 
@@ -57,3 +57,7 @@ The deploy script copies the full `dist` folder into the target HFS plugin direc
 - Ensure the `dist/bin/IconExtractor.exe` exists after building.
 - Run HFS on Windows so the shell icon APIs are available.
 - If icons do not appear immediately, refresh the listing after build/deploy.
+
+## Windows Folder Customization - Foldrion
+
+You can use another project of mine to customize windows folders called [Foldrion](https://zonaro.github.io/foldrion/). It allows you to set custom icons for folders, and those icons will be extracted by this plugin and shown in HFS.
